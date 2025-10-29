@@ -23,7 +23,7 @@ local redzlib = {
 			["Color Dark Text"] = Color3.fromRGB(180, 180, 180),
 			["Color Dark Purple"] = Color3.fromRGB(179, 0, 255),
 			["Color Hub 9"] = Color3.fromRGB(0, 0, 0, 0),
-			["Color Dark Greem"] = Color3.fromRGB(43, 255, 0)
+			["Color Pink"] = Color3.fromRGB(186, 85, 211)
 		}
 	},
 	Info = {
@@ -3067,7 +3067,7 @@ end
 				Position = UDim2.new(1, -10, 0.5),
 				AnchorPoint = Vector2.new(1, 0.5),
 				BackgroundTransparency = 1,
-				Image = "rbxassetid://10723396107"
+				Image = "rbxassetid://10734934585""
 			})
 			
 			FButton.Activated:Connect(function()
